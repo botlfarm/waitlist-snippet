@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAtIso": "2026-11-30T14:33:14.803Z",
-  "generatedAtDisplay": "Nov 30, 2026, 9:33 AM EST",
+  "generatedAtIso": "2026-12-02T16:44:44.549Z",
+  "generatedAtDisplay": "Dec 2, 2026, 11:16 AM EST",
   "timezone": "America/New_York",
   "weeks": 3,
   "paused": false,
@@ -29,44 +29,22 @@
       "displayDate": "Nov 30",
       "weekdayLabel": "Mon",
       "isoWeekday": 1,
-      "isPast": false,
-      "isToday": true,
-      "isOrderingClosed": true,
-      "channelNames": [
-        "Self Serve"
-      ],
-      "items": [
-        {
-          "trackedItemId": 1,
-          "itemName": "Eggs",
-          "unitLabel": "dozen",
-          "status": "Waitlist Full",
-          "approxAvailable": 0,
-          "approxLabel": "Waitlist Full"
-        }
-      ]
+      "isPast": true,
+      "isToday": false,
+      "isOrderingClosed": false,
+      "channelNames": [],
+      "items": []
     },
     {
       "date": "2026-12-01",
       "displayDate": "Dec 1",
       "weekdayLabel": "Tue",
       "isoWeekday": 2,
-      "isPast": false,
+      "isPast": true,
       "isToday": false,
       "isOrderingClosed": false,
-      "channelNames": [
-        "Self Serve"
-      ],
-      "items": [
-        {
-          "trackedItemId": 1,
-          "itemName": "Eggs",
-          "unitLabel": "dozen",
-          "status": "Waitlist Full",
-          "approxAvailable": 0,
-          "approxLabel": "Waitlist Full"
-        }
-      ]
+      "channelNames": [],
+      "items": []
     },
     {
       "date": "2026-12-02",
@@ -74,8 +52,8 @@
       "weekdayLabel": "Wed",
       "isoWeekday": 3,
       "isPast": false,
-      "isToday": false,
-      "isOrderingClosed": false,
+      "isToday": true,
+      "isOrderingClosed": true,
       "channelNames": [
         "Self Serve",
         "Farm Store"
@@ -85,9 +63,9 @@
           "trackedItemId": 1,
           "itemName": "Eggs",
           "unitLabel": "dozen",
-          "status": "Waitlist Full",
-          "approxAvailable": 0,
-          "approxLabel": "Waitlist Full"
+          "status": "Limited",
+          "approxAvailable": 2,
+          "approxLabel": "Limited (~2 dozen)"
         }
       ]
     },
@@ -108,8 +86,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 4,
-          "approxLabel": "Available (~4 dozen)"
+          "approxAvailable": 6,
+          "approxLabel": "Available (~6 dozen)"
         }
       ]
     },
@@ -130,8 +108,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 8,
-          "approxLabel": "Available (~8 dozen)"
+          "approxAvailable": 10,
+          "approxLabel": "Available (~10 dozen)"
         }
       ]
     },
@@ -153,8 +131,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 12,
-          "approxLabel": "Available (~12 dozen)"
+          "approxAvailable": 14,
+          "approxLabel": "Available (~14 dozen)"
         }
       ]
     },
@@ -175,8 +153,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 16,
-          "approxLabel": "Available (~16 dozen)"
+          "approxAvailable": 18,
+          "approxLabel": "Available (~18 dozen)"
         }
       ]
     },
@@ -197,8 +175,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 20,
-          "approxLabel": "Available (~20 dozen)"
+          "approxAvailable": 22,
+          "approxLabel": "Available (~22 dozen)"
         }
       ]
     },
@@ -219,8 +197,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 24,
-          "approxLabel": "Available (~24 dozen)"
+          "approxAvailable": 26,
+          "approxLabel": "Available (~26 dozen)"
         }
       ]
     },
@@ -242,8 +220,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 26,
-          "approxLabel": "Available (~26 dozen)"
+          "approxAvailable": 28,
+          "approxLabel": "Available (~28 dozen)"
         }
       ]
     },
@@ -264,8 +242,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 30,
-          "approxLabel": "Available (~30 dozen)"
+          "approxAvailable": 32,
+          "approxLabel": "Available (~32 dozen)"
         }
       ]
     },
@@ -286,8 +264,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 34,
-          "approxLabel": "Available (~34 dozen)"
+          "approxAvailable": 36,
+          "approxLabel": "Available (~36 dozen)"
         }
       ]
     },
@@ -309,8 +287,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 38,
-          "approxLabel": "Available (~38 dozen)"
+          "approxAvailable": 40,
+          "approxLabel": "Available (~40 dozen)"
         }
       ]
     },
@@ -332,8 +310,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 42,
-          "approxLabel": "Available (~42 dozen)"
+          "approxAvailable": 44,
+          "approxLabel": "Available (~44 dozen)"
         }
       ]
     },
@@ -354,8 +332,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 46,
-          "approxLabel": "Available (~46 dozen)"
+          "approxAvailable": 48,
+          "approxLabel": "Available (~48 dozen)"
         }
       ]
     },
@@ -376,8 +354,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 50,
-          "approxLabel": "Available (~50 dozen)"
+          "approxAvailable": 52,
+          "approxLabel": "Available (~52 dozen)"
         }
       ]
     },
@@ -399,8 +377,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 54,
-          "approxLabel": "Available (~54 dozen)"
+          "approxAvailable": 56,
+          "approxLabel": "Available (~56 dozen)"
         }
       ]
     },
@@ -421,8 +399,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 58,
-          "approxLabel": "Available (~58 dozen)"
+          "approxAvailable": 60,
+          "approxLabel": "Available (~60 dozen)"
         }
       ]
     },
@@ -443,8 +421,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 62,
-          "approxLabel": "Available (~62 dozen)"
+          "approxAvailable": 64,
+          "approxLabel": "Available (~64 dozen)"
         }
       ]
     },
@@ -467,8 +445,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 66,
-          "approxLabel": "Available (~66 dozen)"
+          "approxAvailable": 68,
+          "approxLabel": "Available (~68 dozen)"
         }
       ]
     },
@@ -490,8 +468,164 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 70,
-          "approxLabel": "Available (~70 dozen)"
+          "approxAvailable": 72,
+          "approxLabel": "Available (~72 dozen)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "displayDate": "Dec 21",
+      "weekdayLabel": "Mon",
+      "isoWeekday": 1,
+      "isPast": false,
+      "isToday": false,
+      "isOrderingClosed": false,
+      "channelNames": [
+        "Self Serve"
+      ],
+      "items": [
+        {
+          "trackedItemId": 1,
+          "itemName": "Eggs",
+          "unitLabel": "dozen",
+          "status": "Available",
+          "approxAvailable": 76,
+          "approxLabel": "Available (~76 dozen)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "displayDate": "Dec 22",
+      "weekdayLabel": "Tue",
+      "isoWeekday": 2,
+      "isPast": false,
+      "isToday": false,
+      "isOrderingClosed": false,
+      "channelNames": [
+        "Self Serve"
+      ],
+      "items": [
+        {
+          "trackedItemId": 1,
+          "itemName": "Eggs",
+          "unitLabel": "dozen",
+          "status": "Available",
+          "approxAvailable": 80,
+          "approxLabel": "Available (~80 dozen)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "displayDate": "Dec 23",
+      "weekdayLabel": "Wed",
+      "isoWeekday": 3,
+      "isPast": false,
+      "isToday": false,
+      "isOrderingClosed": false,
+      "channelNames": [
+        "Self Serve",
+        "Farm Store"
+      ],
+      "items": [
+        {
+          "trackedItemId": 1,
+          "itemName": "Eggs",
+          "unitLabel": "dozen",
+          "status": "Available",
+          "approxAvailable": 82,
+          "approxLabel": "Available (~82 dozen)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "displayDate": "Dec 24",
+      "weekdayLabel": "Thu",
+      "isoWeekday": 4,
+      "isPast": false,
+      "isToday": false,
+      "isOrderingClosed": false,
+      "channelNames": [
+        "Self Serve"
+      ],
+      "items": [
+        {
+          "trackedItemId": 1,
+          "itemName": "Eggs",
+          "unitLabel": "dozen",
+          "status": "Available",
+          "approxAvailable": 86,
+          "approxLabel": "Available (~86 dozen)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "displayDate": "Dec 25",
+      "weekdayLabel": "Fri",
+      "isoWeekday": 5,
+      "isPast": false,
+      "isToday": false,
+      "isOrderingClosed": false,
+      "channelNames": [
+        "Self Serve"
+      ],
+      "items": [
+        {
+          "trackedItemId": 1,
+          "itemName": "Eggs",
+          "unitLabel": "dozen",
+          "status": "Available",
+          "approxAvailable": 90,
+          "approxLabel": "Available (~90 dozen)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "displayDate": "Dec 26",
+      "weekdayLabel": "Sat",
+      "isoWeekday": 6,
+      "isPast": false,
+      "isToday": false,
+      "isOrderingClosed": false,
+      "channelNames": [
+        "Self Serve",
+        "Farm Store"
+      ],
+      "items": [
+        {
+          "trackedItemId": 1,
+          "itemName": "Eggs",
+          "unitLabel": "dozen",
+          "status": "Available",
+          "approxAvailable": 94,
+          "approxLabel": "Available (~94 dozen)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "displayDate": "Dec 27",
+      "weekdayLabel": "Sun",
+      "isoWeekday": 7,
+      "isPast": false,
+      "isToday": false,
+      "isOrderingClosed": false,
+      "channelNames": [
+        "Self Serve"
+      ],
+      "items": [
+        {
+          "trackedItemId": 1,
+          "itemName": "Eggs",
+          "unitLabel": "dozen",
+          "status": "Available",
+          "approxAvailable": 98,
+          "approxLabel": "Available (~98 dozen)"
         }
       ]
     }
