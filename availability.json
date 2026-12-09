@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAtIso": "2026-12-09T17:23:22.514Z",
-  "generatedAtDisplay": "Dec 9, 2026, 12:08 PM EST",
+  "generatedAtIso": "2026-12-09T21:23:56.939Z",
+  "generatedAtDisplay": "Dec 9, 2026, 4:23 PM EST",
   "timezone": "America/New_York",
   "weeks": 3,
   "paused": false,
@@ -64,8 +64,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 13,
-          "approxLabel": "Available (~13 dozen)"
+          "approxAvailable": 14,
+          "approxLabel": "Available (~14 dozen)"
         }
       ]
     },
@@ -76,7 +76,7 @@
       "isoWeekday": 4,
       "isPast": false,
       "isToday": false,
-      "isOrderingClosed": false,
+      "isOrderingClosed": true,
       "channelNames": [
         "Self Serve"
       ],
@@ -86,8 +86,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 13,
-          "approxLabel": "Available (~13 dozen)"
+          "approxAvailable": 14,
+          "approxLabel": "Available (~14 dozen)"
         }
       ]
     },
@@ -108,8 +108,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 13,
-          "approxLabel": "Available (~13 dozen)"
+          "approxAvailable": 14,
+          "approxLabel": "Available (~14 dozen)"
         }
       ]
     },
@@ -131,8 +131,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 13,
-          "approxLabel": "Available (~13 dozen)"
+          "approxAvailable": 14,
+          "approxLabel": "Available (~14 dozen)"
         }
       ]
     },
@@ -154,8 +154,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 13,
-          "approxLabel": "Available (~13 dozen)"
+          "approxAvailable": 14,
+          "approxLabel": "Available (~14 dozen)"
         }
       ]
     },
@@ -176,8 +176,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 17,
-          "approxLabel": "Available (~17 dozen)"
+          "approxAvailable": 18,
+          "approxLabel": "Available (~18 dozen)"
         }
       ]
     },
@@ -198,8 +198,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 18,
-          "approxLabel": "Available (~18 dozen)"
+          "approxAvailable": 19,
+          "approxLabel": "Available (~19 dozen)"
         }
       ]
     },
@@ -221,8 +221,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 18,
-          "approxLabel": "Available (~18 dozen)"
+          "approxAvailable": 19,
+          "approxLabel": "Available (~19 dozen)"
         }
       ]
     },
@@ -243,8 +243,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 18,
-          "approxLabel": "Available (~18 dozen)"
+          "approxAvailable": 19,
+          "approxLabel": "Available (~19 dozen)"
         }
       ]
     },
@@ -265,8 +265,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 18,
-          "approxLabel": "Available (~18 dozen)"
+          "approxAvailable": 19,
+          "approxLabel": "Available (~19 dozen)"
         }
       ]
     },
@@ -289,8 +289,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 18,
-          "approxLabel": "Available (~18 dozen)"
+          "approxAvailable": 19,
+          "approxLabel": "Available (~19 dozen)"
         }
       ]
     },
@@ -312,8 +312,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 22,
-          "approxLabel": "Available (~22 dozen)"
+          "approxAvailable": 23,
+          "approxLabel": "Available (~23 dozen)"
         }
       ]
     },
@@ -334,8 +334,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 26,
-          "approxLabel": "Available (~26 dozen)"
+          "approxAvailable": 27,
+          "approxLabel": "Available (~27 dozen)"
         }
       ]
     },
@@ -356,8 +356,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 30,
-          "approxLabel": "Available (~30 dozen)"
+          "approxAvailable": 31,
+          "approxLabel": "Available (~31 dozen)"
         }
       ]
     },
@@ -379,8 +379,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 34,
-          "approxLabel": "Available (~34 dozen)"
+          "approxAvailable": 35,
+          "approxLabel": "Available (~35 dozen)"
         }
       ]
     },
@@ -401,8 +401,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 38,
-          "approxLabel": "Available (~38 dozen)"
+          "approxAvailable": 39,
+          "approxLabel": "Available (~39 dozen)"
         }
       ]
     },
@@ -423,8 +423,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 42,
-          "approxLabel": "Available (~42 dozen)"
+          "approxAvailable": 43,
+          "approxLabel": "Available (~43 dozen)"
         }
       ]
     },
@@ -446,8 +446,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 46,
-          "approxLabel": "Available (~46 dozen)"
+          "approxAvailable": 47,
+          "approxLabel": "Available (~47 dozen)"
         }
       ]
     },
@@ -468,8 +468,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 50,
-          "approxLabel": "Available (~50 dozen)"
+          "approxAvailable": 51,
+          "approxLabel": "Available (~51 dozen)"
         }
       ]
     },
@@ -490,8 +490,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 54,
-          "approxLabel": "Available (~54 dozen)"
+          "approxAvailable": 55,
+          "approxLabel": "Available (~55 dozen)"
         }
       ]
     },
@@ -512,8 +512,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 58,
-          "approxLabel": "Available (~58 dozen)"
+          "approxAvailable": 59,
+          "approxLabel": "Available (~59 dozen)"
         }
       ]
     },
@@ -535,8 +535,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 62,
-          "approxLabel": "Available (~62 dozen)"
+          "approxAvailable": 63,
+          "approxLabel": "Available (~63 dozen)"
         }
       ]
     },
@@ -557,8 +557,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 66,
-          "approxLabel": "Available (~66 dozen)"
+          "approxAvailable": 67,
+          "approxLabel": "Available (~67 dozen)"
         }
       ]
     },
@@ -579,8 +579,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 70,
-          "approxLabel": "Available (~70 dozen)"
+          "approxAvailable": 71,
+          "approxLabel": "Available (~71 dozen)"
         }
       ]
     },
@@ -602,8 +602,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 72,
-          "approxLabel": "Available (~72 dozen)"
+          "approxAvailable": 73,
+          "approxLabel": "Available (~73 dozen)"
         }
       ]
     },
@@ -624,8 +624,8 @@
           "itemName": "Eggs",
           "unitLabel": "dozen",
           "status": "Available",
-          "approxAvailable": 76,
-          "approxLabel": "Available (~76 dozen)"
+          "approxAvailable": 77,
+          "approxLabel": "Available (~77 dozen)"
         }
       ]
     }
